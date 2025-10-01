@@ -1,0 +1,40 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  background-color: #0d0d60;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  color: white;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* container for the image */
+.image-container {
+  max-width: 600px;
+  width: 80%;
+  border: 3px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* makes sure the image fills the whole container while maintaining aspect ratio*/
+.image-container img {
+  width: 100%;
+  height: auto;
+}
